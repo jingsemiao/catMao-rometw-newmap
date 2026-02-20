@@ -899,3 +899,11 @@ GreatElAreesh
 	none
 	5
 	2
+Desouq
+	markazrashed
+	egypt
+	Libyans
+	0 136 20
+	none
+	5
+	6

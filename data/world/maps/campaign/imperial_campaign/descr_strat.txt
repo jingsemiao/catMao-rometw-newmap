@@ -103,7 +103,7 @@ resource_quantity_enabled
 	resource	iron,           2,         54,   91
 	resource	gold,           1,         212,  92
 	resource	glass,          1,         96,   91
-	resource	textiles,       2,         91,   90
+	resource	textiles,       2,         88,   90
 	resource	textiles,       1,         49,   85
 	resource	wine,           1,         65,   86
 	resource	wine,           3,         55,   82
@@ -4916,6 +4916,34 @@ settlement
 {
 	level town
 	region GreatElAreesh
+
+	year_founded 0
+	population 1000
+	plan_set default_set
+	faction_creator egypt
+
+	building
+	{
+		type core_building governors_house
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type port_buildings port
+	}
+}
+
+settlement
+{
+	level town
+	region Desouq
 
 	year_founded 0
 	population 1000
