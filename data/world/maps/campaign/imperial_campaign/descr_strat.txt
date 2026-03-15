@@ -383,6 +383,22 @@ resource_quantity_enabled
 	resource	wine,           1,         86,   23
 	resource	olive_oil,      1,         87,   23
 	resource	olive_oil,      1,         107,  17
+	resource	elephants,      1,         130,  17
+	resource	elephants,      1,         166,  18
+	resource	elephants,      1,         168,  2
+	resource	camels,         1,         168,  10
+	resource	elephants,      1,         179,  16
+	resource	camels,         1,         175,  18
+	resource	elephants,      1,         183,  10
+	resource	grain,          4,         185,  9
+	resource	grain,          4,         182,  17
+	resource	grain,          4,         186,  3
+	resource	elephants,      1,         183,  2
+	resource	elephants,      1,         186,  19
+	resource	camels,         1,         186,  18
+	resource	elephants,      1,         190,  22
+	resource	camels,         1,         193,  15
+	resource	elephants,      1,         191,  14
 end
 
 ;; JNF 2021-06-01 - resources with resource quantity disabled
@@ -577,12 +593,10 @@ resource_quantity_disabled
 	resource	camels,         1,         139,  16
 	resource	camels,         1,         190,  20
 	resource	glass,          1,         180,  19
-	resource	grain,          1,         182,  17
 	resource	textiles,       1,         184,  22
 	resource	camels,         1,         195,  19
 	resource	camels,         1,         167,  13
 	resource	camels,         1,         181,  9
-	resource	grain,          1,         185,  9
 	resource	gold,           1,         192,  4
 	resource	camels,         1,         181,  3
 	resource	copper,         1,         185,  43
