@@ -915,4 +915,12 @@ SouthLusitania
 	none
 	5
 	4
+GreatAracillum
+	Aracillum
+	spain
+	Iberians
+	245 255 96
+	none
+	1
+	4
 

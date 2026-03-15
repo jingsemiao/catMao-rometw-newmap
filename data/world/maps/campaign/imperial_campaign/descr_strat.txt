@@ -2711,6 +2711,14 @@ settlement
 	{
 		type barracks muster_field
 	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type port_buildings port
+	}
 }
 
 settlement
@@ -4989,6 +4997,30 @@ settlement
 
 	year_founded 0
 	population 800
+	plan_set default_set
+	faction_creator gauls
+	building
+	{
+		type core_building governors_house
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type port_buildings port
+	}
+}
+
+
+settlement
+{
+	level town
+	region GreatAracillum
+
+	year_founded 0
+	population 400
 	plan_set default_set
 	faction_creator gauls
 	building
