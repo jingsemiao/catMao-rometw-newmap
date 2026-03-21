@@ -923,4 +923,12 @@ GreatAracillum
 	none
 	1
 	4
+TarraConensis
+	TarraCo
+	spain
+	Iberians
+	122 13 245
+	none
+	5
+	4
 
