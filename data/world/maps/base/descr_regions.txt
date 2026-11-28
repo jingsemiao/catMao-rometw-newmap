@@ -947,4 +947,35 @@ Scotland
 	none
 	3
 	3
-
+Aquitania_South
+	BurDiGala
+	gauls
+	Pictones
+	212 232 42
+	none
+	5
+	6
+Celtica
+	NamNetum
+	gauls
+	Veneti
+	202 126 21
+	none
+	5
+	7
+Aquitania_East
+	Lemonum_East
+	gauls
+	Pictones
+	198 13 36
+	none
+	5
+	6
+Aquitania_SouthEast
+	NeMossos
+	gauls
+	Pictones
+	17 14 101
+	none
+	3
+	3

@@ -5106,6 +5106,91 @@ settlement
 	}
 }
 
+settlement
+{
+	level town
+	region Aquitania_South
+
+	year_founded 0
+	population 400
+	plan_set default_set
+	faction_creator gauls
+	building
+	{
+		type core_building governors_house
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type port_buildings port
+	}
+}
+
+settlement
+{
+	level town
+	region Celtica
+
+	year_founded 0
+	population 400
+	plan_set default_set
+	faction_creator gauls
+	building
+	{
+		type core_building governors_house
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type port_buildings port
+	}
+}
+
+
+settlement
+{
+	level town
+	region Aquitania_East
+
+	year_founded 0
+	population 400
+	plan_set default_set
+	faction_creator gauls
+	building
+	{
+		type core_building governors_house
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+}
+
+settlement
+{
+	level town
+	region Aquitania_SouthEast
+
+	year_founded 0
+	population 400
+	plan_set default_set
+	faction_creator gauls
+	building
+	{
+		type core_building governors_house
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+}
+
 
 character	sub_faction britons, Brigomaglos, general, age 20, , x 36, y 142
 

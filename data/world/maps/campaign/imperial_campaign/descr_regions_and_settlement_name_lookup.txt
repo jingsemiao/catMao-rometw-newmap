@@ -235,3 +235,11 @@ Britannia_West
 Isca
 Scotland
 Edinburgh
+Aquitania_South
+BurDiGala
+Celtica
+NamNetum
+Aquitania_East
+Lemonum_East
+Aquitania_SouthEast
+NeMossos
