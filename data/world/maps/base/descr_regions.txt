@@ -931,4 +931,20 @@ TarraConensis
 	none
 	5
 	4
+Britannia_West
+	Isca
+	britons
+	Brigantes
+	17 14 100
+	none
+	3
+	3
+Scotland
+	Edinburgh
+	britons
+	Brigantes
+	31 75 38
+	none
+	3
+	3
 

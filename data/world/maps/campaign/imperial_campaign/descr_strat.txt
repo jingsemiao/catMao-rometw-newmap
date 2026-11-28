@@ -5060,6 +5060,52 @@ settlement
 	}
 }
 
+settlement
+{
+	level town
+	region Britannia_West
+
+	year_founded 0
+	population 400
+	plan_set default_set
+	faction_creator britons
+	building
+	{
+		type core_building governors_house
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type port_buildings port
+	}
+}
+
+settlement
+{
+	level town
+	region Scotland
+
+	year_founded 0
+	population 400
+	plan_set default_set
+	faction_creator britons
+	building
+	{
+		type core_building governors_house
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type port_buildings port
+	}
+}
+
 
 character	sub_faction britons, Brigomaglos, general, age 20, , x 36, y 142
 

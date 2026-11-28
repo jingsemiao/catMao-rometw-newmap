@@ -231,3 +231,7 @@ GreatAracillum
 Aracillum
 TarraConensis
 TarraCo
+Britannia_West
+Isca
+Scotland
+Edinburgh
